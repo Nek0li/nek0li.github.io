@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Новостройки Москвы и МО — бесплатный подбор квартир и сопровождение сделки</title>
+    <meta name="description" content="Подберём новостройку из 100+ ЖК по Москве и Московской области. Работаем с застройщиком — для вас услуги бесплатны. Полное сопровождение сделки.">
+    <meta name="keywords" content="новостройки Москвы, купить квартиру в новостройке, новостройки МО, подбор квартиры, сопровождение сделки, квартиры от застройщика">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://ваш-домен.рф/">
+
+    <!-- Open Graph (для ссылок в Telegram, WhatsApp и соцсетях) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ищите новостройку в Москве и МО? Подберём из 100+ ЖК бесплатно">
+    <meta property="og:description" content="Мы работаем с застройщиком, оплату получаем от него. Вы не платите за наши услуги, а только выбираете квартиру.">
+    <meta property="og:url" content="https://ваш-домен.рф/">
+    <meta property="og:image" content="https://ваш-домен.рф/images/hero-bg.jpg">
+    <meta property="og:locale" content="ru_RU">
+
+    <!-- Микроразметка Schema.org для поисковиков -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "RealEstateAgent",
+            "name": "Подбор новостроек Москвы и МО",
+            "description": "Бесплатный подбор новостроек из 100+ ЖК по Москве и Московской области и сопровождение сделки.",
+            "telephone": "+79017681727",
+            "email": "abakumovvk@gmail.com",
+            "areaServed": [
+                {"@type": "AdministrativeArea", "name": "Москва"},
+                {"@type": "AdministrativeArea", "name": "Московская область"}
+            ],
+            "priceRange": "Бесплатно для покупателя"
+        }
+    </script>
+
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Сброс и базовые стили */
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+
+        html {
+          scroll-behavior: smooth;
+        }
+
+        body {
+          font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+          color: #111111;
+          background-color: #ffffff;
+          line-height: 1.5;
+          overflow-x: hidden;
+        }
+
+        img {
+          max-width: 100%;
+          display: block;
+        }
+
+        a {
+          text-decoration: none;
+          color: inherit;
+        }
+
+        /* --- ЭКРАН 1: Hero --- */
+        .hero {
+          position: relative;
+          min-height: 100vh;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          text-align: center;
+          padding: 40px 20px 80px;
+          color: #ffffff;
+          /* Замените URL на ваше фото интерьера */
+          background: url('6a94099f-b100-4578-9942-9f8df2193ee7.png') center/cover no-repeat;
+        }
+
+        /* Тёмно-зелёный оверлей как на скриншоте */
+        .hero::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background: linear-gradient(135deg, rgba(20, 48, 50, 0.86) 0%, rgba(28, 62, 64, 0.78) 100%);
+          z-index: 1;
+        }
+
+        .hero-content {
+          position: relative;
+          z-index: 2;
+          max-width: 820px;
+        }
+
+        .hero h1 {
+          font-size: clamp(32px, 5vw, 56px);
+          font-weight: 700;
+          letter-spacing: -0.5px;
+          margin-bottom: 18px;
+          line-height: 1.15;
+        }
+
+        .hero p {
+          font-size: clamp(16px, 2vw, 22px);
+          font-weight: 400;
+          margin-bottom: 36px;
+          opacity: 0.95;
+        }
+
+        .btn-cta {
+          display: inline-block;
+          background-color: #ffffff;
+          color: #0055ff;
+          font-size: 16px;
+          font-weight: 600;
+          padding: 18px 42px;
+          border-radius: 6px;
+          transition: transform 0.2s ease, box-shadow 0.2s ease;
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+          cursor: pointer;
+        }
+
+        .btn-cta:hover {
+          transform: translateY(-2px);
+          box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+          background-color: #f8faff;
+        }
+
+        /* Стрелка вниз */
+        .scroll-down {
+          position: absolute;
+          bottom: 28px;
+          left: 50%;
+          transform: translateX(-50%);
+          z-index: 2;
+          width: 32px;
+          height: 32px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          opacity: 0.85;
+          transition: opacity 0.2s, transform 0.2s;
+        }
+
+        .scroll-down:hover {
+          opacity: 1;
+          transform: translateX(-50%) translateY(4px);
+        }
+
+        .scroll-down svg {
+          width: 26px;
+          height: 26px;
+          stroke: #ffffff;
+          stroke-width: 1.8;
+          fill: none;
+        }
+
+        /* --- ОБЩАЯ СТРУКТУРА СПЛИТ-БЛОКОВ --- */
+        .split-section {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          min-height: 90vh;
+          background-color: #ffffff;
+        }
+
+        .split-text {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          padding: 8% 10%;
+        }
+
+        .split-text h2 {
+          font-size: clamp(26px, 3.2vw, 40px);
+          font-weight: 700;
+          margin-bottom: 24px;
+          color: #0a0a0a;
+          line-height: 1.2;
+        }
+
+        .split-text p {
+          font-size: clamp(16px, 1.5vw, 20px);
+          color: #333333;
+          line-height: 1.65;
+          max-width: 520px;
+        }
+
+        .split-text ul {
+          list-style: disc;
+          padding-left: 22px;
+          font-size: clamp(16px, 1.5vw, 20px);
+          color: #333333;
+          line-height: 1.8;
+        }
+
+        .split-text ul li {
+          margin-bottom: 8px;
+        }
+
+        .split-image {
+          width: 100%;
+          height: 100%;
+          min-height: 420px;
+          object-fit: cover;
+        }
+
+        /* --- ЭКРАН 4: Контакты --- */
+        .contacts {
+          min-height: 90vh;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          text-align: center;
+          padding: 80px 20px;
+          background-color: #ffffff;
+        }
+
+        .contacts h2 {
+          font-size: clamp(28px, 3.5vw, 42px);
+          font-weight: 700;
+          margin-bottom: 36px;
+          color: #0a0a0a;
+        }
+
+        .contact-list {
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+          font-size: clamp(18px, 1.8vw, 22px);
+          font-weight: 400;
+          color: #222222;
+          font-style: normal;
+        }
+
+        .contact-list a {
+          transition: color 0.2s ease;
+        }
+
+        .contact-list a:hover {
+          color: #0055ff;
+        }
+
+        /* --- АДАПТИВНОСТЬ ДЛЯ МОБИЛЬНЫХ --- */
+        @media (max-width: 900px) {
+          .split-section {
+            grid-template-columns: 1fr;
+            min-height: auto;
+          }
+
+          /* В блоке "Сколько стоит?" текст сверху, фото снизу */
+          .cost-section .split-text {
+            order: 1;
+          }
+          .cost-section .split-image {
+            order: 2;
+          }
+
+          /* В блоке "В чём наша роль?" фото сверху, текст снизу */
+          .role-section .split-image {
+            order: 1;
+          }
+          .role-section .split-text {
+            order: 2;
+          }
+
+          .split-text {
+            padding: 48px 24px;
+          }
+
+          .split-image {
+            min-height: 300px;
+            max-height: 420px;
+          }
+
+          .hero {
+            padding: 60px 20px 90px;
+          }
+
+          .btn-cta {
+            width: 100%;
+            max-width: 340px;
+            padding: 16px 24px;
+          }
+        }
+    </style>
+</head>
+<body>
+
+<main>
+    <!-- ЭКРАН 1: Первый экран -->
+    <section class="hero" aria-label="Подбор новостроек в Москве и МО">
+        <div class="hero-content">
+            <h1>Ищите новостройку?</h1>
+            <p>Подберём новостройку из 100+ ЖК по Москве и МО</p>
+            <!-- Кнопка переносит к блоку контактов -->
+            <a href="#contacts" class="btn-cta">Получить Сопровождение</a>
+        </div>
+
+        <!-- Стрелка вниз к следующему блоку -->
+        <a href="#cost" class="scroll-down" aria-label="Прокрутить вниз">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <polyline points="5 9 12 16 19 9"></polyline>
+            </svg>
+        </a>
+    </section>
+
+    <!-- ЭКРАН 2: Сколько стоит? -->
+    <section id="cost" class="split-section cost-section" aria-labelledby="cost-heading">
+        <div class="split-text">
+            <h2 id="cost-heading">Сколько стоит?</h2>
+            <p>
+                Мы работаем с застройщиком, и оплату получаем от него.<br>
+                Вы НЕ ПЛАТИТЕ за наши услуги, а только выбираете квартиру.
+            </p>
+        </div>
+        <!-- Замените на ваше фото ЖК (2-й скриншот / башни) -->
+        <img
+                class="split-image"
+                src="91c21baf-2d5a-4b3b-beab-3a5405d1146b.png"
+                alt="Современные жилые комплексы — новостройки Москвы и МО"
+                loading="lazy"
+        >
+    </section>
+
+    <!-- ЭКРАН 3: В чём наша роль? -->
+    <section class="split-section role-section" aria-labelledby="role-heading">
+        <!-- Замените на ваше фото двора/ЖК (3-й скриншот) -->
+        <img
+                class="split-image"
+                src="photo_5292269457189316933_x.jpg"
+                alt="Благоустроенный двор и современный жилой комплекс"
+                loading="lazy"
+        >
+        <div class="split-text">
+            <h2 id="role-heading">В чём наша роль?</h2>
+            <ul>
+                <li>Подбор новостройки под ваши параметры</li>
+                <li>Сопровождение сделки</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 4: Контактная информация -->
+    <section id="contacts" class="contacts" aria-labelledby="contacts-heading">
+        <h2 id="contacts-heading">Контактная информация</h2>
+        <address class="contact-list">
+            <a href="tel:+79017681727">+7 901 768 17 27</a>
+            <a href="mailto:abakumovvk@gmail.com">abakumovvk@gmail.com</a>
+            <a href="https://t.me/Gikkrop" target="_blank" rel="noopener noreferrer">ТГ: @Gikkrop</a>
+        </address>
+    </section>
+</main>
+
+</body>
+</html>
